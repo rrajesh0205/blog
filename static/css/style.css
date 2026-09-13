@@ -35,6 +35,8 @@ body, html
 }
 input[type="text"]
 {
+    font-family: 'HelveticaNeueLTPro', sans-serif;
+    font-weight: 400;
     width: 100%;
     font-family: "Mona-Sans Regular";
     font-size: 18px;
