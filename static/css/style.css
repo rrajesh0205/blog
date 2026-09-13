@@ -54,6 +54,8 @@ textarea
 
 input[type="submit"], button[type="submit"]
 {   
+    font-family: 'HelveticaNeueLTPro', sans-serif;
+    font-weight: 400;
     height: 50px;
     width: 100%;
     margin-top: 50px;
@@ -61,7 +63,8 @@ input[type="submit"], button[type="submit"]
 }
 button[type="submit"], input[type="submit"]
 { 
-  font-family: "Mona-Sans Regular";
+  font-family: 'HelveticaNeueLTPro', sans-serif;
+  font-weight: 400;
   display: inline-block;  
   height: 94px;
   width: 100%;
@@ -103,7 +106,9 @@ a:hover{
     transform: translate(-50%, -50%);
     height:100%;*/
 }
-.createcontainer{    
+.createcontainer{  
+  font-family: 'HelveticaNeueLTPro', sans-serif;
+  font-weight: 400;  
   /*padding-top: 50px;*/
   position: relative;
   left: 25%;
@@ -115,6 +120,8 @@ a:hover{
   height:100%;*/
 }
 form{
+  font-family: 'HelveticaNeueLTPro', sans-serif;
+  font-weight: 400;
   font-size: 30px;
   /*letter-spacing: 1.5px;*/
   text-transform: lowercase;
@@ -122,6 +129,8 @@ form{
 }
 
 .article{
+    font-family: 'HelveticaNeueLTPro', sans-serif;
+    font-weight: 400;
     font-size: 15px;
     font-weight: 400;
     box-sizing: content-box;
@@ -738,7 +747,8 @@ b span
     overflow: hidden;
     background-color: #ffc515;
     color: black;
-    position: fixed;
+    position: sticky;
+    z-index:1; /*Add this*/
     bottom: 0;
     width: 100%;
-  }
+    }
